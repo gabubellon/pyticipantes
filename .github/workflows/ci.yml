@@ -24,3 +24,14 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: docker build -t pyticipantes .
+  # Check fixo para a proteção da main: exija só este. Ele passa apenas se todos os jobs
+  # acima passarem, então mudar a matriz de Python não trava mais os PRs.
+  ci-ok:
+    if: always()
+    needs: [testes, docker]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Todos os jobs passaram?
+        run: |
+          echo "testes=${{ needs.testes.result }} docker=${{ needs.docker.result }}"
+          test "${{ needs.testes.result }}" = success && test "${{ needs.docker.result }}" = success
