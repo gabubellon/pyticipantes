@@ -41,6 +41,7 @@ Basta repetir a pessoa em outra linha. Cada linha gera um certificado:
   dos certificados novos). Os arquivos ganham um número na frente (`001_`, `002_`…), então
   nunca se sobrescrevem: `001_Maria_Exemplo_Tutorial_de_Python.pdf`,
   `002_Maria_Exemplo_Palestra_de_Abertura.pdf`.
+  Se a sua planilha não tiver a coluna `evento`, troque `{evento}` pelo nome da sua coluna (ex.: `{nome_palestra}`) ou remova-o em Gerar → Opções → Nome dos arquivos.
 - No envio, **cada certificado vai num e-mail separado**: quem tem 5 certificados recebe
   5 e-mails. Isso conta para os limites do Gmail, veja [Envio por e-mail](ENVIO-EMAIL.md).
 

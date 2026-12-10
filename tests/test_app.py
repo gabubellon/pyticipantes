@@ -4,8 +4,10 @@ def test_saude(cliente):
 
 
 def test_exemplos_para_download(cliente):
-    assert cliente.get("/exemplos/exemplo.csv").status_code == 200
-    assert cliente.get("/exemplos/fundo-exemplo.png").status_code == 200
+    with cliente.get("/exemplos/exemplo.csv") as r:
+        assert r.status_code == 200
+    with cliente.get("/exemplos/fundo-exemplo.png") as r:
+        assert r.status_code == 200
     assert cliente.get("/exemplos/outro.txt").status_code == 404
 
 
