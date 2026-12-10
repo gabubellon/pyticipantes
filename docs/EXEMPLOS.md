@@ -4,7 +4,7 @@ Quer experimentar antes de usar seus dados? Baixe os dois arquivos abaixo.
 
 | Arquivo | Para quê |
 |---|---|
-| [exemplo.csv](downloads/exemplo.csv) | Planilha com 3 participantes fictícios (passo 1) |
+| [exemplo.csv](downloads/exemplo.csv) | Planilha com 4 linhas: 3 participantes fictícios, a Maria com 2 certificados (passo 1) |
 | [fundo-exemplo.png](downloads/fundo-exemplo.png) | Imagem de fundo do certificado (passo 2) |
 
 ## Como testar

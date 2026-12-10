@@ -18,7 +18,7 @@ make rebuild    # reconstrói a imagem sem cache
 nada se perde ao recriar o container. A porta é publicada só em `127.0.0.1`.
 O botão "Abrir pasta" não funciona dentro do container; use a pasta `saida/` do projeto.
 
-## Sem Docker (Python >= 3.10)
+## Sem Docker (Python >= 3.11)
 
 ```bash
 python -m venv .venv && source .venv/bin/activate

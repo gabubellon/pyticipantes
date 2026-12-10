@@ -19,7 +19,7 @@ make run            # ou: docker compose up -d --build
 
 Abra **http://127.0.0.1:8000**. A documentação fica em `/docs/` no próprio app.
 
-### Com Python (>= 3.10)
+### Com Python (>= 3.11)
 
 ```bash
 git clone https://github.com/gabubellon/pyticipantes.git
