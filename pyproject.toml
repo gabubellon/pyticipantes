@@ -9,7 +9,7 @@ description = "Certificados de participação em PDF a partir de uma planilha, c
 readme = "README.md"
 license = "AGPL-3.0-or-later"
 license-files = ["LICENSE"]
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 keywords = ["certificados", "pdf", "eventos", "flask", "self-hosted"]
 classifiers = [
     "License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+)",
@@ -19,9 +19,9 @@ classifiers = [
     "Operating System :: OS Independent",
 ]
 dependencies = [
-    "flask>=3.0",
-    "pandas>=2.2",
-    "reportlab>=4.2",
+    "flask>=3.1",
+    "pandas>=3.1",
+    "reportlab>=5.1",
     "openpyxl>=3.1",
     "xlrd>=2.0",
     "waitress>=3.0",
@@ -35,8 +35,8 @@ Repository = "https://github.com/gabubellon/pyticipantes"
 Documentation = "https://gabubellon.github.io/pyticipantes/"
 
 [dependency-groups]  # PEP 735: pip install --group docs
-docs = ["mkdocs>=1.6", "mkdocs-material>=9.5"]
-dev = ["pytest>=8", "ruff>=0.6"]
+docs = ["mkdocs>=1.6", "mkdocs-material>=9.8"]
+dev = ["pytest>=9.2", "ruff>=0.17"]
 
 [tool.hatch.version]
 path = "src/pyticipantes/__init__.py"

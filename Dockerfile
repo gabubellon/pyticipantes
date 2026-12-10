@@ -1,5 +1,5 @@
 # Estágio 1: gera a documentação (MkDocs) que o app serve em /docs/
-FROM python:3.13-slim AS docs
+FROM python:3.15-slim AS docs
 WORKDIR /src
 COPY pyproject.toml .
 RUN pip install --no-cache-dir -U pip && pip install --no-cache-dir --group docs
@@ -10,7 +10,7 @@ COPY src/pyticipantes/exemplos ./src/pyticipantes/exemplos
 RUN mkdocs build -q
 
 # Estágio 2: app
-FROM python:3.13-slim
+FROM python:3.15-slim
 ENV PYTHONUNBUFFERED=1 PYTHONDONTWRITEBYTECODE=1 PYTICIPANTES_HOST=0.0.0.0
 WORKDIR /app
 COPY pyproject.toml README.md ./
