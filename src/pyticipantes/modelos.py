@@ -28,7 +28,7 @@ def modelo_padrao(nome: str, id_: str) -> dict:
                 "alinhamento": "centro", "x": 10, "y": y, "largura": 80}
     return {
         "id": id_, "nome": nome, "pagina": "paisagem",
-        "nome_arquivo": "{nome}", "coluna_email": "email",
+        "nome_arquivo": "{nome}_{evento}", "coluna_email": "email",
         "fundo": None, "planilha": None,
         "blocos": [
             bloco("CERTIFICADO DE PARTICIPAÇÃO", 28, 25, "Helvetica-Bold"),
