@@ -26,6 +26,24 @@ Crie um arquivo `.xlsx`, `.xls` ou `.csv` com **uma linha por certificado** e um
 - Para enviar e-mail, uma coluna precisa ter o e-mail (por padrão `email`).
 - Quer testar? Baixe a [planilha e o fundo de exemplo](EXEMPLOS.md).
 
+### Vários certificados para a mesma pessoa
+
+Basta repetir a pessoa em outra linha. Cada linha gera um certificado:
+
+| nome | email | evento | data | hora | local |
+|---|---|---|---|---|---|
+| Maria Exemplo | maria@exemplo.com | Tutorial de Python | 21 de Outubro | 4 horas | Auditório A |
+| Maria Exemplo | maria@exemplo.com | Palestra de Abertura | 23 de Outubro | 1 hora | Auditório Principal |
+
+- O que muda entre os certificados vai numa coluna, como `evento`. Use qualquer nome:
+  uma coluna `nome_palestra` vira o campo `{nome_palestra}`.
+- No **nome do arquivo**, use `{nome}_{evento}` para identificar cada PDF (já é o padrão
+  dos certificados novos). Os arquivos ganham um número na frente (`001_`, `002_`…), então
+  nunca se sobrescrevem: `001_Maria_Exemplo_Tutorial_de_Python.pdf`,
+  `002_Maria_Exemplo_Palestra_de_Abertura.pdf`.
+- No envio, **cada certificado vai num e-mail separado**: quem tem 5 certificados recebe
+  5 e-mails. Isso conta para os limites do Gmail, veja [Envio por e-mail](ENVIO-EMAIL.md).
+
 ## 3. Os 4 passos
 
 Na barra do topo escolha o certificado (ou crie outro em **+ Novo**) e siga os passos.

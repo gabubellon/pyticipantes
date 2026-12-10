@@ -29,3 +29,6 @@ ignoradas nas iniciais.
 
 `nome`, `evento`, `hora`, `data`, `local` e `email` (veja [Exemplos para teste](EXEMPLOS.md)). Você pode ter
 quantas colunas quiser e reescrever os textos.
+
+O nome do arquivo padrão é `{nome}_{evento}`, assim cada PDF de quem tem mais de um
+certificado fica identificado. Veja [Vários certificados para a mesma pessoa](USO.md#varios-certificados-para-a-mesma-pessoa).
